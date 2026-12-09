@@ -1,0 +1,70 @@
+{
+  "schema": "ns4-nce-test10-immutable-source/1",
+  "original_directory": "external:legacy-test10",
+  "source_semantics_modified": false,
+  "files": {
+    "README.md": {
+      "sha256": "9a00dfebfd3619db3c9032909a33ea5b79fe4206211a42215daa4b7edeac71b4",
+      "bytes": 5264,
+      "source": "external:legacy-test10/README.md",
+      "copy": "nce-runtime/tests/legacy/test10/source/README.md",
+      "copied_mode": "0444"
+    },
+    "build_reloc_manifest.py": {
+      "sha256": "a0978fa271c23d4630a2733c4c9b502ca67365e17f916d49ee2f21208b280949",
+      "bytes": 6996,
+      "source": "external:legacy-test10/build_reloc_manifest.py",
+      "copy": "nce-runtime/tests/legacy/test10/source/build_reloc_manifest.py",
+      "copied_mode": "0444"
+    },
+    "guest_entry.S": {
+      "sha256": "08a9f0cb4e843274f3e68d2da0c8c1db2b8ca8d7cdb72d54103294b5862c4adb",
+      "bytes": 741,
+      "source": "external:legacy-test10/guest_entry.S",
+      "copy": "nce-runtime/tests/legacy/test10/source/guest_entry.S",
+      "copied_mode": "0444"
+    },
+    "inspect_sdk_relocs.py": {
+      "sha256": "cc317f0b7f95ec89241404ce42836ed0110f102bb4c73e9507030669524f4c3a",
+      "bytes": 7369,
+      "source": "external:legacy-test10/inspect_sdk_relocs.py",
+      "copy": "nce-runtime/tests/legacy/test10/source/inspect_sdk_relocs.py",
+      "copied_mode": "0444"
+    },
+    "inspect_threadid.py": {
+      "sha256": "062d681fe3a0705182cb815a188bc5c90fd983b8caf52cbd9dc99a7ebe0ce19c",
+      "bytes": 3002,
+      "source": "external:legacy-test10/inspect_threadid.py",
+      "copy": "nce-runtime/tests/legacy/test10/source/inspect_threadid.py",
+      "copied_mode": "0444"
+    },
+    "pack_segments.py": {
+      "sha256": "30eba902267120017486e1b71abc1e2c17dd1ec1c7b8041bcba7c703ba59bf3e",
+      "bytes": 4249,
+      "source": "external:legacy-test10/pack_segments.py",
+      "copy": "nce-runtime/tests/legacy/test10/source/pack_segments.py",
+      "copied_mode": "0444"
+    },
+    "run_android.sh": {
+      "sha256": "c47a5fb080cc3f51148a6aec4d208131bd356912c829940739c850e9f0e42734",
+      "bytes": 3173,
+      "source": "external:legacy-test10/run_android.sh",
+      "copy": "nce-runtime/tests/legacy/test10/source/run_android.sh",
+      "copied_mode": "0444"
+    },
+    "test_offline.py": {
+      "sha256": "881833fc491976b8e7353af513ddfe5bb282fb49132dd5675bede1460bb5c5fa",
+      "bytes": 1749,
+      "source": "external:legacy-test10/test_offline.py",
+      "copy": "nce-runtime/tests/legacy/test10/source/test_offline.py",
+      "copied_mode": "0444"
+    },
+    "tls_return_probe.cpp": {
+      "sha256": "bc721f6d88503a356081b2396e180b799c46f8f4d983d09632daff8f555f2ee9",
+      "bytes": 28875,
+      "source": "external:legacy-test10/tls_return_probe.cpp",
+      "copy": "nce-runtime/tests/legacy/test10/source/tls_return_probe.cpp",
+      "copied_mode": "0444"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+// Verified exact offline variants; experimental only, not Tegra equivalence.
+inline constexpr std::array<MaxwellPairAlias,2> maxwell_1y_local_aliases{{
+  {{"7d8f7f1062f225ba214ae33a91babb8ccccdcea92ab5ad012355178e2342b602","e482dd6c9138eedd6494627b1ba04c96f467b0798b4f57c499878f8b98740c90"},{"7d8f7f1062f225ba214ae33a91babb8ccccdcea92ab5ad012355178e2342b602","c8bbd029789924e450bee17f5177ef7f5ca1375df3115cb9c8d11ff6f39b6834"}},
+  {{"d58062196e54fc334d472a919493ddf6bcec784bd23861b3285892c235ae9d4b","0972dd4e0154dbc5cf08173395a3b41880e62d499f97a0052be0b93c7ef55929"},{"7d8f7f1062f225ba214ae33a91babb8ccccdcea92ab5ad012355178e2342b602","c8bbd029789924e450bee17f5177ef7f5ca1375df3115cb9c8d11ff6f39b6834"}}
+}};

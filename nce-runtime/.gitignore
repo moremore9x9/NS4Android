@@ -1,0 +1,10 @@
+references/
+reports/
+build/
+*.bin
+*.nso
+*.nca
+*.nsp
+*.xci
+prod.keys
+title.keys

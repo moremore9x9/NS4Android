@@ -1,0 +1,65 @@
+# Private game files and local metadata
+/private/
+
+# Reference repositories
+/references/
+
+# Generated outputs
+/generated/
+/build/
+/build-*/
+/out/
+/analysis/
+
+# CMake, Ninja and compiler outputs
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.ninja
+.ninja_*
+
+# Development environments
+/.venv/
+/.gradle/
+/.idea/
+
+# Ghidra projects
+*.gpr
+*.rep/
+*.lock
+
+# Proprietary and sensitive files
+*.nsp
+*.xci
+*.nca
+*.tik
+*.keys
+prod.keys
+title.keys
+*.npdm
+
+# Build artifacts
+*.apk
+*.aab
+*.so
+*.o
+*.obj
+
+# Android/Gradle local state and signing material
+.cxx/
+*.iml
+*.jks
+*.keystore
+
+# Local settings
+local.properties
+__pycache__/
+*.pyc
+*.log
+
+# OS metadata
+.DS_Store
+
+# Agent/session state
+/.omo/

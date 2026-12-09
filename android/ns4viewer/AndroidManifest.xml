@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.ns4.debugviewer">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="33"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:label="NS4 VI Debug Viewer" android:debuggable="true"
+                 android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity android:name=".Viewer" android:exported="true" android:screenOrientation="landscape"/>
+    </application>
+</manifest>

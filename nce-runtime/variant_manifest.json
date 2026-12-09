@@ -1,0 +1,108 @@
+{
+  "schema": "ns4-nce-variant/11A",
+  "variant_id": "01006cf00cf60000-application-v0-sdk8d20111b",
+  "title_id": "01006CF00CF60000",
+  "origin": "BASE_APPLICATION_CNMT_VERSION_0",
+  "display_version": "NOT_PARSED_NOT_ASSUMED",
+  "automatic_update_selection": false,
+  "update_1_3_0": "EXCLUDED; another variant requires its own manifests,hashes,offsets",
+  "sdk_required_sha256": "8d20111b4f1dd9a301901ed9c2a0f31ce5678076f7b233bfb8bdbafe52f955f1",
+  "modules": {
+    "rtld": {
+      "path": "private/extracted/exefs/rtld",
+      "sha256": "bc52eeaae18053433a64caeeed0c12b63fd29fbde635346d732203ec41f585f0",
+      "size": 7435,
+      "origin": "BASE_APPLICATION_VERSION_0",
+      "program_nca_member": "/0/rtld",
+      "dependency_names_from_historical_same_hash_inventory": [],
+      "dependency_evidence": "HISTORICAL_INVENTORY_HASH_MATCH; not multimodule-link proof; main/subsdk1 require11Breaudit",
+      "inventory_sha256": "b203aec1d581b777f58d370518e2738d0b8df3424e0d9454a83d40ae28ff6026"
+    },
+    "sdk": {
+      "path": "private/extracted/exefs/sdk",
+      "sha256": "8d20111b4f1dd9a301901ed9c2a0f31ce5678076f7b233bfb8bdbafe52f955f1",
+      "size": 5374456,
+      "origin": "BASE_APPLICATION_VERSION_0",
+      "program_nca_member": "/0/sdk",
+      "dependency_names_from_historical_same_hash_inventory": [],
+      "dependency_evidence": "HISTORICAL_INVENTORY_HASH_MATCH; not multimodule-link proof; main/subsdk1 require11Breaudit",
+      "inventory_sha256": "77effbc742b33d9bad213d0048962cc89a198bfbc39734b61d10012609e2a2c3"
+    },
+    "main": {
+      "path": "private/extracted/exefs/main",
+      "sha256": "596d5db51ccc0b108c183f8b63358be7d4ff1b138a8e26ac360cffedd1925050",
+      "size": 19123096,
+      "origin": "BASE_APPLICATION_VERSION_0",
+      "program_nca_member": "/0/main",
+      "dependency_names_from_historical_same_hash_inventory": [
+        "D:/Nintendo/NSW_8.2.1/NintendoSDK/Libraries/NX-NXFP2-a64/Release//multimedia.nss",
+        "D:/Nintendo/NSW_8.2.1/NintendoSDK/Libraries/NX-NXFP2-a64/Release//glslc.nss",
+        "D:/Nintendo/NSW_8.2.1/NintendoSDK/Libraries/NX-NXFP2-a64/Release//opengl.nss",
+        "nnSdk.nss"
+      ],
+      "dependency_evidence": "HISTORICAL_INVENTORY_HASH_MATCH; not multimodule-link proof; main/subsdk1 require11Breaudit",
+      "inventory_sha256": "850932d1dbadcc7537f993b9c894cc16e076545e5c89412b901a64a719184631"
+    },
+    "subsdk0": {
+      "path": "private/extracted/exefs/subsdk0",
+      "sha256": "2ac9587ec0d20a2bda42d7a8f04574f18af3e047d9864a599070d57666b1811e",
+      "size": 3535964,
+      "origin": "BASE_APPLICATION_VERSION_0",
+      "program_nca_member": "/0/subsdk0",
+      "dependency_names_from_historical_same_hash_inventory": [],
+      "dependency_evidence": "HISTORICAL_INVENTORY_HASH_MATCH; not multimodule-link proof; main/subsdk1 require11Breaudit",
+      "inventory_sha256": "572630319183adbfc3a2a46b882777302ce25a89307fe00d85d5346ea3a2d744"
+    },
+    "subsdk1": {
+      "path": "private/extracted/exefs/subsdk1",
+      "sha256": "5535bedc3a91fb560b8bcd3f7dc6e4318c38ad09184195880ae05d13a46d67fe",
+      "size": 4552723,
+      "origin": "BASE_APPLICATION_VERSION_0",
+      "program_nca_member": "/0/subsdk1",
+      "dependency_names_from_historical_same_hash_inventory": [],
+      "dependency_evidence": "HISTORICAL_INVENTORY_HASH_MATCH; not multimodule-link proof; main/subsdk1 require11Breaudit",
+      "inventory_sha256": "1e73bf3f9842d5c57fc1c4a4b35acc77dda9ff978d3333bd71c2a232fca3a559"
+    },
+    "subsdk2": {
+      "path": "private/extracted/exefs/subsdk2",
+      "sha256": "2eb431e29231261c36c47341d54554a40dae5075a460f3425a09bcfb52e48bb4",
+      "size": 13349130,
+      "origin": "BASE_APPLICATION_VERSION_0",
+      "program_nca_member": "/0/subsdk2",
+      "dependency_names_from_historical_same_hash_inventory": [],
+      "dependency_evidence": "HISTORICAL_INVENTORY_HASH_MATCH; not multimodule-link proof; main/subsdk1 require11Breaudit",
+      "inventory_sha256": "7f52edbfba7e374d5de22032867c1f31f0051effb521202a5e577048312cb5ee"
+    }
+  },
+  "npdm": {
+    "path": "private/extracted/exefs/main.npdm",
+    "sha256": "967e9d41ef7f082b4181310c01485cce9e3e8f0f82755e31557f220d411e41ee",
+    "program_id": "01006CF00CF60000",
+    "aarch64": true,
+    "address_space_type": 3,
+    "main_thread_priority": 44,
+    "main_thread_stack_size": 10485760
+  },
+  "origin_evidence": {
+    "cnmt_path": "private/metadata/cnmt/Application_01006cf00cf60000.cnmt",
+    "cnmt_sha256": "bea9d51ca6f14ddd9d226f16657967feb3679ff698f98c5379c3764974559c5a",
+    "cnmt_content_type": "Application",
+    "cnmt_version": 0,
+    "program_content": {
+      "content_id": "0b489fe1dbb8ccddca84832f6296e838",
+      "expected_sha256": "0b489fe1dbb8ccddca84832f6296e8385bea05c77c53791c30afabfe585dd8d1",
+      "size": 13096943616
+    },
+    "historical_pairing_report": "experiments/test_results/sdk-layout-v4-9/program-nca-pairing.json",
+    "historical_pairing_report_sha256": "6705b72c57d582b1802481428b50d2dec01079d361775d1fa9c6bb2e6828919c",
+    "historical_pairing_status": "VERIFIED_SAME_PROGRAM_NCA_MEMBERS",
+    "current_exefs_all_match_paired_program_members": true,
+    "full_program_nca_hash_recomputed_this_session": false,
+    "keys_or_tickets_opened_this_tool": false
+  },
+  "limits": [
+    "Historical per-member NCA pairing reused and matched to current CNMT/ExifFS; 13GiB NCA not decrypted or rehashed in11A.",
+    "Dependency strings are pinned audit evidence, not proof of provider ordering or final runtime compatibility.",
+    "No ROMFS readiness, constructors, multimodule execution or game startup is established."
+  ]
+}

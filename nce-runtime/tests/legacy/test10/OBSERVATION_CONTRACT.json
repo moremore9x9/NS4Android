@@ -1,0 +1,53 @@
+{
+  "schema": "ns4-test10-observation-contract/1",
+  "source_semantics_modified": false,
+  "entry": "SDK+0x338540 ThreadManagerImpl callable entry",
+  "matrix": {
+    "guest_base_arguments": ["0x7000000000", "0x7100000000"],
+    "priorities": [44, 63],
+    "modes": ["pre-tls", "post-tls", "full-return"],
+    "process_isolation": true
+  },
+  "mapping_scope": {
+    "sdk": "mmap(nullptr) private image16MiB; actual address reported",
+    "guest_base_argument": "Preferred call-memory placement only",
+    "call_memory": "64KiB, legacy may fallback; reports distinguish exact/fallback",
+    "main_stack_npdm_materialized": false
+  },
+  "expected_original_path": [
+    "ThreadManagerImpl entry338540",
+    "QueryMemory wrapper389814/SVC6",
+    "GetThreadPriority wrapper389864/SVC0C",
+    "SetupThreadObjectUnsafe333FB0 and original helpers",
+    "GetThreadId wrapper38997C/SVC25",
+    "Original handle32 store intoThreadType+1B0",
+    "Original ThreadId64 store intoThreadType+1B8",
+    "MRS3385D0/LDR3385D4/MSR3385D8",
+    "Original epilogue3385DC..3385EC RET (full-return only)"
+  ],
+  "checked": {
+    "svc_counts": "QueryMemory=1,priority=1,ThreadId=1",
+    "query_memory_effect": "MemoryInfo40 exact fixture; originalPageInfo store; no duplicate servicePageInfo write",
+    "priority": "Original wrapperstore, fixture44/63, earlier output sentinel71 retained untilservice",
+    "thread_id": "64-bit wrapper output plus original ThreadType store; 1122334455667788 or99AABBCCDDEEFF00",
+    "thread_handle": "Fixture20001, original ThreadType store",
+    "pre_tls": "Stop3385D0; expectedSP; X19object,X20handle,X21bootglobaladdress",
+    "post_tls": "VirtualMRS/MSR eachonce, originalLDR fromTLR+1F0, expectedSP/X8 and selectedGPR",
+    "full_return": "OriginalRET3385EC reachesindependentRXlandingpad, SPentryrestored, LR=landingpad, X19=1919,X20=2020,X21=2121,X29=2929",
+    "guards": "Words before/after448-byteThreadType and two64-bitTLRslotguards",
+    "host_tls": "PhysicalTPIDR_EL0before==after; originalbaseline neverwritesphysicalguestTPIDR"
+  },
+  "not_verified_completely": [
+    "FullX0-X30 arbitraryinitial/finalstate",
+    "ExplicitX18preservation",
+    "SIMD_V0-V31_FPCR_FPSR",
+    "FullPSTATE/NZCVpreservationcontract",
+    "Full448-byteThreadType snapshot equality",
+    "OriginalHorizonkernel behavior",
+    "AuthenticguestTLR/threadlayout outside selectedinstruction",
+    "Unicorndifferential equivalence",
+    "SDK/module/game startup"
+  ],
+  "legacy_transition": "BRentry plusBRKsignal/siglongjmp diagnosticreturn; unchanged",
+  "runtime_integration_requirement": "Separate currentAPI execution and completecontexttransition evidence; baseline12PASS alone doesnotpass11Aintegratedgate"
+}
